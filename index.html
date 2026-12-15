@@ -886,6 +886,62 @@ footer{margin-top:0;padding:40px 0 48px;font-size:13px;border-top:1px solid var(
 #resView-play .cap-featured{margin-bottom:30px}#resView-play .cap-subhead,#resView-built .cap-subhead,#resView-read .cap-subhead{margin-top:6px}
 .crumb{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;margin-bottom:14px;position:relative;z-index:3}.crumb a{color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:5px 14px;cursor:pointer;transition:.2s}.crumb a:hover{background:var(--red-2);border-color:var(--red-2)}.crumb span{color:#6E6E78}.crumb b{color:#C4C4CC;font-weight:600}
 .pl-fn{font-size:13px;color:var(--soft);margin:12px 4px 0;font-style:italic}
+.x-aw-dr{display:inline-block;margin:8px 0 0 8px;font-size:11px;font-weight:700;color:#8E8E99;border:1px dashed #C4C4CC;border-radius:10px;padding:1px 9px}
+
+/* v61 */
+.x-glance{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.x-gl-t{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:8px;transition:.3s var(--ease);overflow:hidden}
+.x-gl-t:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(11,11,13,.1);border-color:rgba(227,38,46,.35)}
+.x-gl-t span{width:48px;height:48px;border-radius:14px;background:var(--grad-red);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 22px rgba(227,38,46,.3)}.x-gl-t span svg{width:24px;height:24px}
+.x-gl-t b{font-size:46px;letter-spacing:-2px;line-height:1.05;margin-top:6px}.x-gl-t p{margin:0;font-size:15px;color:var(--soft);line-height:1.55}
+@media(max-width:900px){.x-glance{grid-template-columns:1fr 1fr}}
+.x-bey-i.idea em{} 
+/* onboarding: sticky compact progress, smaller tiles */
+.onboard-progress{position:sticky;top:78px;z-index:40;margin:0 0 26px!important;padding-top:6px!important}
+.ob-hero{grid-template-columns:auto 1fr!important;gap:22px!important;padding:12px 24px!important;margin-bottom:0!important;border-radius:18px!important;box-shadow:0 12px 30px rgba(0,0,0,.25)!important}
+.ob-ring,.ob-ring svg{width:68px!important;height:68px!important}.ob-ring b{font-size:19px!important;letter-spacing:-.5px!important}.ob-ring span{font-size:10px!important}
+.ob-ring-bg,.ob-ring-fg{stroke-width:11!important}
+.ob-hero-text{display:flex;align-items:center;gap:26px;flex-wrap:wrap;justify-content:space-between}
+.ob-hero-text h3{font-size:18px!important;margin:0!important}.ob-hero-text p{font-size:14px!important;margin:2px 0 0!important}
+.ob-hero-text>div{min-width:0}
+.ob-phase-nav{gap:8px!important}.ob-phase-nav button{padding:6px 12px!important;font-size:12.5px!important}
+.ob-phase{margin-bottom:38px!important;scroll-margin-top:180px!important}
+.ob-phase-head{margin-bottom:16px!important;grid-template-columns:40px 1fr auto!important;gap:14px!important}.ob-phase-num{width:40px!important;height:40px!important;font-size:18px!important}.ob-phase-head h3{font-size:22px!important}.ob-phase-head p{font-size:14px!important;margin-top:2px!important}
+.ob-grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))!important;gap:12px!important}
+.ob-card{padding:13px 15px 12px!important;border-radius:13px!important}
+.ob-card-top{margin-bottom:8px!important;gap:9px!important}.ob-ic{width:30px!important;height:30px!important;border-radius:9px!important}.ob-ic svg{width:16px!important;height:16px!important}
+.ob-cat{font-size:10px!important}.ob-card h4{font-size:15px!important;margin-bottom:3px!important}.ob-sum{font-size:12.5px!important;line-height:1.45!important;margin:0 0 6px!important}
+.ob-more summary{font-size:12px!important}.ob-action{font-size:12px!important;padding:6px 10px!important}
+.x-gl-t.ph{border-style:dashed;background:#FCFCFD}.x-gl-t.ph b{color:#B8B8C2}.x-gl-soon{font-style:normal;font-size:11px;font-weight:700;color:#8E8E99;border:1px dashed #C4C4CC;border-radius:10px;padding:1px 9px;align-self:flex-start;margin-top:2px}
+
+/* v63 compact glance */
+.x-glance{grid-template-columns:repeat(3,1fr)!important;gap:12px!important}
+.x-gl-t{display:grid!important;grid-template-columns:52px 1fr;column-gap:16px;row-gap:0;align-items:center;padding:16px 18px!important;border-radius:18px!important;background:linear-gradient(135deg,#fff 60%,#FFF5F5)!important;border:1px solid var(--line)!important}
+.x-gl-t::before{content:"";position:absolute;left:0;top:18%;bottom:18%;width:4px;border-radius:0 4px 4px 0;background:var(--grad-red)}
+.x-gl-t span{grid-row:1/3;width:52px!important;height:52px!important;border-radius:15px!important}.x-gl-t span svg{width:24px!important;height:24px!important}
+.x-gl-t b{font-size:30px!important;letter-spacing:-1px!important;margin:0!important;line-height:1.1}
+.x-gl-t p{font-size:13.5px!important;line-height:1.4!important;margin:2px 0 0!important}
+.x-gl-t:hover{transform:translateY(-3px)}
+@media(max-width:900px){.x-glance{grid-template-columns:1fr!important}}
+
+/* v65 McKinsey-style stats */
+.x-glance{grid-template-columns:repeat(3,1fr)!important;gap:0 48px!important}
+.x-gl-t{display:block!important;background:none!important;border:0!important;border-top:2px solid var(--ink)!important;border-radius:0!important;padding:18px 0 34px!important;box-shadow:none!important;overflow:visible}
+.x-gl-t::before,.x-gl-t::after{display:none!important}
+.x-gl-t b{display:block;font-size:68px!important;line-height:1!important;letter-spacing:-3px!important;font-weight:800;background:linear-gradient(120deg,#FF4B55,#E3262E 55%,#B5121A);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin:0 0 12px!important}
+.x-gl-t strong{display:block;font-size:20px;letter-spacing:-.3px;color:var(--ink);margin-bottom:4px}
+.x-gl-t p{margin:0!important;font-size:15px!important;color:var(--soft);line-height:1.5!important}
+.x-gl-t:hover{transform:none!important;box-shadow:none!important;border-top-color:var(--red-2)!important}
+@media(max-width:900px){.x-glance{grid-template-columns:1fr 1fr!important;gap:0 24px!important}.x-gl-t b{font-size:48px!important}}
+
+/* v66 smaller stats */
+.x-glance{gap:0 40px!important}
+.x-gl-t{padding:12px 0 16px!important;border-top-width:2px!important}
+.x-gl-t b{font-size:38px!important;letter-spacing:-1.5px!important;margin:0 0 6px!important}
+.x-gl-t strong{font-size:15.5px!important;margin-bottom:1px!important}
+.x-gl-t p{font-size:13.5px!important}
+.x-glance.sm{margin-bottom:30px}
+.a-chips-l{margin:18px 0 8px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
 /* ===== Where we sit ===== */
 .w-intro p{font-size:17px;line-height:1.65;color:var(--soft);max-width:680px;margin:0 0 28px}
 .w-wrap{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start}
@@ -1233,6 +1289,21 @@ html .rv.in{opacity:1;transform:none}
 @media(max-width:900px){.bento{grid-template-columns:1fr}.bt-main{grid-row:auto;min-height:0}.bt-i.wide{grid-column:auto}.hhero h1{font-size:46px}.page>.section-head.ph h2{font-size:38px!important}.ph-ic{display:none}}
 html,body{overflow-x:clip}
 
+
+/* ===== v67 uniform icon system: one stroke, one colour, three sizes ===== */
+html body{--ic-s:34px;--ic-m:44px;--ic-l:56px}
+html body :is(.ob-ic,.x-ask-ic,.x-ev-ic,.x-bey-h span,.path-ic,.bt-ic,.x-medal,.hj i,.client-tile-icon){display:flex!important;align-items:center;justify-content:center;flex:none!important;color:#fff!important;border-radius:28%!important;background:var(--grad-red)!important;box-shadow:0 8px 18px rgba(227,38,46,.26),inset 0 1px 0 rgba(255,255,255,.35)!important}
+html body :is(.ob-ic){width:var(--ic-s)!important;height:var(--ic-s)!important}
+html body :is(.x-ask-ic,.x-ev-ic,.x-bey-h span,.path-ic){width:var(--ic-m)!important;height:var(--ic-m)!important}
+html body :is(.bt-ic,.x-medal,.hj i){width:var(--ic-l)!important;height:var(--ic-l)!important}
+html body :is(.ob-ic) svg{width:17px!important;height:17px!important}
+html body :is(.x-ask-ic,.x-ev-ic,.x-bey-h span,.path-ic) svg{width:22px!important;height:22px!important}
+html body :is(.bt-ic,.x-medal,.hj i) svg{width:27px!important;height:27px!important}
+html body :is(.ob-ic,.x-ask-ic,.x-ev-ic,.x-bey-h span,.path-ic,.bt-ic,.x-medal,.hj i) svg{color:#fff!important;stroke:#fff!important;stroke-width:1.9!important;display:block}
+/* placeholder / not-yet-live tiles stay muted, same size */
+html body .x-evc.proposed .x-ev-ic{background:linear-gradient(135deg,#B9B9C2,#8E8E99)!important;box-shadow:none!important}
+/* inline (tile-less) icons: same stroke */
+html body :is(.structure-block-head,.portfolio-title,.bcs-note,.client-tab,.pc-search,.gs-trigger,.journey-quicklink) svg{stroke-width:1.9}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 </head>
@@ -1270,7 +1341,6 @@ html,body{overflow-x:clip}
  <div class="hstats" id="homeStats"></div>
 </div><span class="scroll-cue"></span></section>
 
-<section class="marq" id="homeMarq"></section>
 
 <section class="sec"><div class="bento">
  <div class="bt bt-main"><div><div class="eyebrow">About BCS</div><div class="about2-big" style="margin-top:16px">Techno-functional professionals bridging <em>business needs</em> and <em>tech possibilities</em>.</div></div><a class="link-arrow" onclick="go('bcs')">Read the full story of BCS &rarr;</a></div>
@@ -1284,8 +1354,6 @@ html,body{overflow-x:clip}
 <section class="sec"><div class="sh"><div class="eyebrow">Explore the hub</div><h2>Find what you need</h2><p>Every topic has its own page. Start with the group that matches what you are looking for.</p></div>
 <div class="paths" id="homePaths"></div></section>
 
-<section class="sec alt"><div class="sh"><div class="eyebrow">Latest at BCS</div><h2>What's happening</h2><p>New joiners, wins, team outings and updates from across BCS.</p></div>
-<div id="homeLatest"></div></section>
 
 <section class="sec alt"><div class="sig-brief">
  <div><div class="eyebrow" style="margin-bottom:14px">The company</div><p>Sigmoid is an AI-first data solutions company, founded in 2013, that helps enterprises turn data into measurable business value through data engineering, cloud modernization, and Generative and Agentic AI. Backed by Peak XV Partners and working with Fortune 500 clients across CPG, pharma, BFSI and industrials, Sigmoid combines strong data foundations with deep domain expertise.</p><a class="link-arrow" onclick="go('portfolios')">See how Sigmoid is organised →</a></div>
@@ -1299,12 +1367,11 @@ html,body{overflow-x:clip}
 <div class="section-head"><div class="eyebrow">The Business</div><h2>Know BCS</h2><p class="sub">What BCS does, and where it shows up across Sigmoid's portfolios.</p></div>
 <div class="sigmoid-intro">Business Consulting &amp; Solutions (BCS) is Sigmoid's consulting practice — the layer that brings together business context, consulting thinking, domain knowledge, analytics and technology to solve client problems and create measurable business value. BCS is a standalone practice at Sigmoid, parallel to Business Operations, Data Engineering and Data Science. It was formalised as a separate practice in 2025; before that, the work sat within the Data Science practice. It doesn't own any portfolio by itself — instead it works inside every one of them, alongside every other practice.</div>
 
-<div class="sec"><div class="sh"><div class="eyebrow">By the numbers</div><h2>Where BCS stands today</h2><p>As shared at the BCS All-Hands, 8 Dec 2026. Sources: BCS Revenue Tracker (to Sep 2026), BCS Footprint Tracker CY26.</p></div>
-<div class="stats-band"><div class="stats-grid" id="bcsStatsGrid"></div></div></div>
+<div class="sec" id="bcsGlance"></div>
 <div class="sec alt" id="bcsStory"></div>
 <div class="sec" id="bcsAbout"></div>
-<div class="sec alt" id="bcsBeyond"></div>
-<div class="sec" id="bcsGrowth"></div>
+<div class="sec alt" id="bcsGrowth"></div>
+<div class="sec" id="bcsBeyond"></div>
 <div class="sec alt" id="bcsLifeTeaser"><div class="sh"><div class="eyebrow">Beyond the work</div><h2>Events & Recognition</h2><p>The rhythms and recognition that keep the practice close.</p></div><div class="x-teaser"><a onclick="goLife('lifeEvents')"><b>Events and rhythms</b><span>The annual All-Hands, the Friday TGIF and more.</span><i>See events &rarr;</i></a><a onclick="goLife('tgifArchive')"><b>TGIF archive</b><span>Every project and capability session, searchable.</span><i>Browse sessions &rarr;</i></a><a onclick="goLife('lifeRewards')"><b>Rewards and recognition</b><span>What gets recognised, and why.</span><i>See the awards &rarr;</i></a></div></div>
 </div>
 
@@ -1345,7 +1412,7 @@ html,body{overflow-x:clip}
 </div>
 
 </div>
-<div class="sec alt"><div class="sh"><div class="eyebrow">Step 2 · BCS in each portfolio</div><h2>Portfolio by portfolio</h2><p>Pick a portfolio to see who facilitates BCS's work there and the clients within it.</p></div>
+<div class="sec alt"><div class="sh"><div class="eyebrow">Step 2 · BCS in each portfolio</div><h2>Portfolio by portfolio</h2><p>Pick a portfolio to see who represents BCS on its Portfolio Leadership Team (PLT) and the clients within it.</p></div>
 <div class="portfolio-tabs" id="portfolioTabs"></div>
 <div id="portfolioDetail"></div></div>
 </div>
@@ -1383,15 +1450,7 @@ html,body{overflow-x:clip}
 
 <div class="sec"><div class="sh"><div class="eyebrow">The main path</div><h2>Two ways in, one path forward</h2><p>People join BCS on the MC track or the BIA track. The two teams are now one, so the BIA track no longer exists as a separate path: everyone shares one ladder from Engagement Manager onward.</p></div>
 <div id="careerMap"></div><div id="careerDetail"></div>
-<div class="cm-merge-note">
- <div class="cm-step"><i>01</i><h4>Start on your track</h4><p>Consulting (MC) colleagues grow through MCA, MC and SMC. BIA colleagues grow through BA, SBA and AM. Entry roles are MCA and BA.</p></div>
- <div class="cm-step"><i>02</i><h4>SMC and AM are the same level</h4><p>MC and SBA, and SMC and AM, sit at the same level on each track. SMC and AM are where people management can begin: more client-facing work and, often, a first small group of direct reports.</p></div>
- <div class="cm-step"><i>03</i><h4>Merge at EM, then one path</h4><p>From Engagement Manager the tracks are identical: SEM, then AD, Director, Senior Director and VP, which is the leadership band.</p></div>
-</div></div>
-
-<div class="sec alt"><div class="sh"><div class="eyebrow">Campus hiring · 2027</div><h2>Who joins the base of the pyramid next year</h2><p>Only 5 of 59 people are at entry level today. 42 people joined in the last year, but just 2 of them at the entry level (graduate interns turned FTEs). Two campus hiring drives will build the base back up.</p></div>
-<div class="cc-grid" id="careerCampus"></div>
-<div class="cc-why"><div><b>Analysts and Consultants grow into Managers and PDOs</b><span>The base is where tomorrow's delivery leaders start.</span></div><div><b>High demand across projects</b><span>The whole system wants BCS presence on engagements, and wants Analysts and Consultants to staff them.</span></div><div><b>Interns convert</b><span>Engineering interns convert to BA, and MBA summer interns convert to MCA.</span></div></div></div>
+</div>
 
 <div class="sec"><div class="sh"><div class="eyebrow">Good to know</div><h2>What the path asks of you</h2></div>
 <div class="good2">
@@ -1537,7 +1596,7 @@ const leaders=[
  {name:'Imteaz Ahmed',role:'Consultant',img:'',email:'Add email',phone:'Add phone',profile:'',linkedin:'#placeholder-linkedin',expertise:'BCS leadership',reportsTo:'Shashikiran PB',dotted:true,reports:[]},
  {name:'Srinivas L Pothukuchi',role:'Consultant',img:'',email:'Add email',phone:'Add phone',profile:'',linkedin:'#placeholder-linkedin',expertise:'BCS leadership',reportsTo:'Shashikiran PB',dotted:true,reports:[]},
  {name:'Amit Thakkar',role:'Director',img:'',email:'Add email',phone:'Add phone',profile:'',linkedin:'#placeholder-linkedin',expertise:'BCS leadership',reportsTo:'Shashikiran PB',reports:[]},
- {name:'Mahi',role:'Associate Manager · BCS Consulting (SMC-calibrated)',img:'',email:'Add email',phone:'Add phone',profile:'',linkedin:'#placeholder-linkedin',expertise:'Business consulting · Client delivery',reportsTo:'Shikhar Golash',reports:[]}
+ {name:'Mahantesh Revankar',role:'Associate Manager',img:'data:image/jpeg;base64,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',email:'mahi.revankar@sigmoidanalytics.com',phone:'',profile:'',linkedin:'https://www.linkedin.com/in/mahanteshrevankar/',expertise:'Business consulting · Client delivery',reportsTo:'Shikhar Golash',reports:[]}
 ];
 const portfolios=[
  {id:'PF1',businessLeader:'Sundeep Kumar',deliveryLead:'Adarsh Kumar',plt:[{practice:'Data Engineering',name:'Prateek Srivastava'},{practice:'Dev / DataOps',name:'Chandan Pandey'},{practice:'Product Engineering',name:'Pranam Mohanty'},{practice:'Data Science',name:'Sachin Kumar Manjhi'},{practice:'Data Analytics',name:'Dushyant Kumar'},{practice:'Business Consulting (BCS)',name:'Vikram Kumar Yadav'}],bcsFacilitator:'Vikram Kumar Yadav',bcsNote:'Vikram is BCS\'s Portfolio Consulting Leader (SPOC) for PF1 — the point of contact for BCS\'s work on this portfolio\'s accounts. He facilitates BCS\'s engagement here; he is not PF1\'s overall business leader.',clients:[{name:'Unilever',img:'https://www.google.com/s2/favicons?domain=unilever.com&sz=64'},{name:'Nestlé',img:'https://www.google.com/s2/favicons?domain=nestle.com&sz=64'},{name:'PepsiCo',img:'https://www.google.com/s2/favicons?domain=pepsico.com&sz=64'},{name:'Procter & Gamble',img:'https://www.google.com/s2/favicons?domain=pg.com&sz=64'},{name:'Kraft Heinz',img:'https://www.google.com/s2/favicons?domain=kraftheinzcompany.com&sz=64'},{name:'Pfizer',img:'https://www.google.com/s2/favicons?domain=pfizer.com&sz=64'},{name:'Novartis',img:'https://www.google.com/s2/favicons?domain=novartis.com&sz=64'},{name:'Roche',img:'https://www.google.com/s2/favicons?domain=roche.com&sz=64'}],description:'This is BCS\'s biggest portfolio engagement, with the largest and most mature client accounts. It focuses majorly on CPG, with 73% of BCS\'s engagements here in the CPG space, alongside a strong Life Sciences presence at 25% and a handful of engagements across Industrials and other verticals. Work concentrates on Supply Chain, Finance, Sales-RTM and RGM — reflecting deep, long-running engagements with established accounts.',focus:'Largest / mature accounts',stage:'Established',capabilities:'Account growth, consulting, analytics & transformation',verticals:[['CPG',73],['Life Sciences',25]],domains:[['SCM',17],['Finance',15],['Sales-RTM',14],['RGM',14],['Marketing',9]]},
@@ -1686,6 +1745,8 @@ const funPool={food:['Hyderabadi biryani','Masala dosa','Momos','Butter chicken'
 function seedHash(str){let h=0;for(let i=0;i<str.length;i++){h=(h*31+str.charCodeAt(i))>>>0}return h}
 function funFactsFor(name){const h=seedHash(name);return {food:funPool.food[h%funPool.food.length],hobby:funPool.hobby[Math.floor(h/7)%funPool.hobby.length],lang:funPool.lang[Math.floor(h/13)%funPool.lang.length],quirk:funPool.quirk[Math.floor(h/19)%funPool.quirk.length]}}
 function renderLeaders(){document.getElementById('leaderGrid').innerHTML=leaders.map((p,i)=>{const led=portfolios.filter(pf=>pf.bcsFacilitator===p.name).map(pf=>pf.id);const tagHtml=led.length?`<div class="leader-dept">BCS Facilitator — ${led.join(', ')}</div>`:(p.unit?`<div class="leader-dept">Leads ${p.unit}</div>`:'');const isVP=p.role==='Vice President';const fun=funFactsFor(p.name);const funHtml=`<div class="leader-funfacts"><b>Fun Facts (placeholder)</b><div class="fun-row">${ic('utensils')}<span>Favourite food: ${fun.food}</span></div><div class="fun-row">${ic('compass')}<span>Hobby: ${fun.hobby}</span></div><div class="fun-row">${ic('globe')}<span>Languages: ${fun.lang}</span></div><div class="fun-row">${ic('lightbulb')}<span>${fun.quirk}</span></div></div>`;const expertiseHtml=p.expertise?`<div class="leader-expertise">${p.expertise}</div>`:'';const linkedinBtn=p.linkedin?`<a class="leader-linkedin${p.linkedin.startsWith('#placeholder')?' placeholder':''}" href="${p.linkedin}" target="${p.linkedin.startsWith('#placeholder')?'_self':'_blank'}" rel="noopener" onclick="event.stopPropagation()" title="${p.linkedin.startsWith('#placeholder')?'LinkedIn — to be added':'View LinkedIn profile'}">${ic('linkedin')}</a>`:'';return `<div class="leader-card${isVP?' leader-card-vp':''}" id="leader-${i}" onclick="toggleLeader(${i})">${linkedinBtn}${p.img?`<img class="leader-photo" src="${p.img}" alt="${p.name}">`:`<div class="leader-photo leader-initials">${initials(p.name)}</div>`}<div class="leader-name">${p.name}</div><div class="leader-role">${p.role}</div>${tagHtml}${expertiseHtml}<div class="leader-hint contact-cta">CLICK TO VIEW CONTACT & FUN FACTS</div><div class="leader-contact"><div class="contact-row"><b>Email:</b> ${p.email&&p.email.includes('@')?`<a href="mailto:${p.email}">${p.email}</a>`:p.email}</div><div class="contact-row"><b>Phone:</b> ${p.phone}</div>${p.profile?`<div class="contact-row"><b>Profile:</b> <a href="${p.profile}" target="_blank" rel="noopener" onclick="event.stopPropagation()">View profile →</a></div>`:''}${funHtml}</div></div>`}).join('')}
+portfolios.forEach(p=>{const r=p.plt.find(x=>x.practice==='Business Consulting (BCS)');if(!r)return;const nm=r.name==='Shashikiran Prakash'?'Shashikiran PB':r.name;p.bcsFacilitator=nm;
+ p.bcsNote=nm==='Shashikiran PB'?'BCS does not have a dedicated lead for PF2 yet. Shashikiran, who heads BCS, is its representative on the PF2 Portfolio Leadership Team (PLT).':`${nm.split(' ')[0]} is BCS's representative on the ${p.id} Portfolio Leadership Team (PLT) and the point of contact for BCS's work on this portfolio's accounts.`});
 function renderPortfolioTabs(){document.getElementById('portfolioTabs').innerHTML=portfolios.map(p=>`<button class="portfolio-tab ${activePortfolio===p.id?'active':''}" onclick="setPortfolio('${p.id}')">${p.id}</button>`).join('')}
 function renderPortfolioDetail(){
  let p=portfolios.find(x=>x.id===activePortfolio);
@@ -1699,7 +1760,7 @@ function renderPortfolioDetail(){
   <div class="portfolio-title-row"><div><div class="portfolio-title">${p.id}</div><div class="portfolio-badges"><span class="portfolio-badge">${p.focus}</span><span class="portfolio-badge">${p.stage}</span></div></div></div>
   <div class="bcs-note">${ic('triangle-alert')}<span>${p.bcsNote}</span></div>
   <div class="portfolio-summary" style="margin-top:18px">
-   <div class="portfolio-lead-block"><h4>BCS's facilitator for ${p.id}</h4>${bcsLeadCard}
+   <div class="portfolio-lead-block"><h4>BCS lead on the ${p.id} PLT</h4>${bcsLeadCard}
     <div class="portfolio-metrics" style="grid-template-columns:1fr;margin-top:14px"><div class="portfolio-metric"><b>Industries Served (BCS)</b><span>${vertText}</span></div><div class="portfolio-metric"><b>Top Focus Areas (BCS)</b><span>${domText}</span></div></div>
    </div>
    <div class="portfolio-clients"><h4>Key Accounts</h4><div class="client-logos">${clientHtml}</div>${clientNote}<p class="portfolio-description" style="margin-top:14px">${p.description}</p></div>
@@ -1754,7 +1815,8 @@ const bcsLatest=[
 ];
 function latestGo(i){const it=bcsLatest[i];go(it.page);if(it.tab)setTimeout(()=>setPeopleTab(it.tab),10)}
 function renderHomeLatest(){
- document.getElementById('homeLatest').innerHTML=`<div class="latest-strip"><div class="eyebrow">Latest at BCS</div><div class="latest-grid">${bcsLatest.map((it,i)=>`<div class="latest-card" onclick="latestGo(${i})">${it.img?`<img class="latest-img" src="${it.img}" alt="">`:''}<div class="latest-meta"><span class="latest-tag">${it.tag}</span><span class="latest-date">${it.date}</span></div><div class="latest-title">${it.title}</div><div class="latest-text">${it.text}</div><div class="latest-more">Read more →</div></div>`).join('')}</div></div>`;
+ const hl=document.getElementById('homeLatest');if(!hl)return;
+ hl.innerHTML=`<div class="latest-strip"><div class="eyebrow">Latest at BCS</div><div class="latest-grid">${bcsLatest.map((it,i)=>`<div class="latest-card" onclick="latestGo(${i})">${it.img?`<img class="latest-img" src="${it.img}" alt="">`:''}<div class="latest-meta"><span class="latest-tag">${it.tag}</span><span class="latest-date">${it.date}</span></div><div class="latest-title">${it.title}</div><div class="latest-text">${it.text}</div><div class="latest-more">Read more →</div></div>`).join('')}</div></div>`;
 }
 
 /* ---- Know BCS: numbers ---- */
@@ -1767,6 +1829,7 @@ const bcsStats=[
  {value:()=>portfolios.length+'',label:'Portfolios Covered',sub:'BCS works inside every one'}
 ];
 function renderBcsStats(){
+ if(!document.getElementById('bcsStatsGrid'))return;
  document.getElementById('bcsStatsGrid').innerHTML=bcsStats.map(s=>{
   const val=typeof s.value==='function'?s.value():s.value;
   return `<div class="stat-tile"><div class="stat-value" data-final="${val}"${s.noAnim?' data-noanim="1"':''}>${val}</div><div class="stat-label">${s.label}</div><div class="stat-sub">${s.sub}</div></div>`;
@@ -1813,7 +1876,7 @@ const bcsAbout={
 function renderBcsAbout(){
  const a=bcsAbout;
  document.getElementById('bcsAbout').innerHTML=`
-  <div class="a-block"><h3>Who we are</h3><div class="a-who">${a.who}</div><div class="a-chips">${a.identities.map(x=>`<span>${x}</span>`).join('')}</div></div>
+  <div class="a-block"><h3>Who we are</h3><div class="a-who">${a.who}</div><div class="a-chips-l">The different roles we play</div><div class="a-chips">${a.identities.map(x=>`<span>${x}</span>`).join('')}</div></div>
  <div class="a-block"><h3>What we do</h3><div class="a-three">${a.what.map(w=>`<div class="a-card"><div class="n">${w.n}</div><h4>${w.t}</h4><p>${w.d}</p></div>`).join('')}</div><div class="a-around"><b>Plus the work around the work:</b> ${a.around}</div></div>
  <div class="a-block"><h3>How we work, and when</h3><div class="a-two">
   <div><ul class="a-values">${a.how.map(x=>`<li>${x}</li>`).join('')}</ul><div class="a-note">These echo Sigmoid's CATCH values.</div></div>
@@ -1853,19 +1916,18 @@ function revenueChartSvg(){
  s+=`<line x1="${dx}" x2="${dx}" y1="${top-8}" y2="${B}" class="rev-divider"/><text x="${dx-8}" y="${top-12}" class="rev-fy" text-anchor="end">FY26</text><text x="${dx+8}" y="${top-12}" class="rev-fy">FY27</text></svg>`;
  return s;
 }
+function renderBcsGlance(){
+ const el=document.getElementById('bcsGlance');if(!el)return;
+ const tg=tgifSessions.filter(x=>x.st==='Done'&&!x.hol).length;
+ const t=[['70 + 5','colleagues','in the BCS family today'],['8.5','years','average experience across the team'],['34','years','average age of the team'],['5','portfolios','with BCS working in every one of them'],['3','core industries','CPG, Life Sciences and BFSI'],['14','case studies','worked on by the team'],['23','presales threads','worked on to help win new business'],[String(tg),'TGIF showcases','held so far, one teammate at a time'],['9','team parties and outings','so far, because the team matters too']];
+ el.innerHTML=`<div class="sh"><div class="eyebrow">In short</div><h2>BCS at a glance</h2><p>The quick version, for anyone who is new to us.</p></div><div class="x-glance">${t.map(x=>`<div class="x-gl-t"><b>${x[0]}</b><strong>${x[1]}</strong><p>${x[2]}</p></div>`).join('')}</div>`;
+}
 function renderBcsGrowth(){
  const fp=bcsFootprintVert.map(r=>`<div class="bar-row"><span class="bar-name${r.strong?' strong':''}">${r.n}</span><div class="bar-track"><div class="bar-goal"></div><div class="bar-fill${r.strong?' strong':''}" style="width:${r.v/60*100}%"></div></div><span class="bar-val">${r.v}%</span></div>`).join('');
  const rv=bcsRevVert.map(r=>`<div class="bar-row"><span class="bar-name">${r.n}</span><div class="bar-track"><div class="bar-fill" style="width:${r.pct/71*100}%"></div></div><span class="bar-val">${r.amt} · ${r.pct}%</span></div>`).join('');
  document.getElementById('bcsGrowth').innerHTML=`
- <div class="section-mini-head" style="margin-top:34px"><h3>How we're growing</h3><p>Revenue up almost 4× in a year — with plenty of room left to grow. <i>Source: BCS Revenue Tracker (to Sep 2026), BCS Footprint Tracker CY26.</i></p></div>
- <div class="grow-top">
-  <div class="grow-card"><div class="grow-card-title">BCS revenue per month, K$ · Apr 2025 – Sep 2026</div>${revenueChartSvg()}<div class="grow-legend"><span><i class="lg-fy26"></i>FY26</span><span><i class="lg-fy27"></i>FY27</span><span class="grow-legend-note">Only labelled months are exact figures.</span></div></div>
-  <div class="grow-kpis">
-   <div class="grow-kpi"><div class="grow-kpi-val red">$1.74M</div><div class="grow-kpi-txt"><b>FY27 so far (Apr–Sep)</b> — already more than all of FY26 ($1.29M)</div></div>
-   <div class="grow-kpi"><div class="grow-kpi-val">+294%</div><div class="grow-kpi-txt">vs the <b>same six months last year</b></div></div>
-   <div class="grow-kpi"><div class="grow-kpi-val">28 → 72</div><div class="grow-kpi-txt"><b>people in a year</b>; revenue per person +52%</div></div>
-  </div>
- </div>
+ <div class="sh"><div class="eyebrow">Growth</div><h2>How we're growing</h2><p>A young practice that is growing fast, in people and in clients.</p></div>
+ <div class="x-glance sm"><div class="x-gl-t"><b>28 → 72</b><strong>people</strong><p>team growth in a year</p></div><div class="x-gl-t"><b>42</b><strong>new joiners</strong><p>in the last 12 months</p></div><div class="x-gl-t"><b>10</b><strong>new clients</strong><p>first work with BCS in the last 12 months</p></div></div>
  <div class="grow-bottom">
   <div class="grow-card"><div class="grow-card-title">BCS footprint by vertical, CY26</div>${fp}<div class="bar-foot"><span class="bar-goal-key"></span>Goal: 50–60%</div></div>
  </div>`;
@@ -1882,7 +1944,8 @@ const clientIndustries=[
   CL('Compass Group','compass-group.com','open'),CL('Conagra Brands','conagrabrands.com','open'),CL('OSI Group','osigroup.com','open'),CL('Heineken','heineken.com','open'),CL('Mondelēz','mondelezinternational.com','open')]},
  {name:'Other',icon:'compass',total:9,footprint:'0%',clients:[CL('OpenX','openx.com','open'),CL('Jack in the Box','jackinthebox.com','open'),CL('Lionsgate','lionsgate.com','open'),CL('Hewlett Packard Enterprise','hpe.com','open'),CL('ADQ','adq.ae','open'),CL('HP','hp.com','open'),CL('Air Products','airproducts.com','open'),CL('Kayzen','kayzen.io','open'),CL('Bain & Company','bain.com','open')]}
 ];
-const CLIENT_STATUS={new:{label:'New this year',sub:'Won in the last 12 months — BCS works here'},existing:{label:'Existing clients',sub:'BCS works here'},open:{label:'Not yet',sub:'Sigmoid client, no BCS yet'}};
+const CLIENT_STATUS={new:{label:'New this year',sub:'Won in the last 12 months — BCS works here'},existing:{label:'Existing clients',sub:'BCS works here'},open:{label:'Not yet',sub:'Sigmoid client, no BCS involvement yet'}};
+clientIndustries.sort((a,b)=>['CPG','Life Sciences','BFS','Other'].indexOf(a.name)-['CPG','Life Sciences','BFS','Other'].indexOf(b.name));
 let activeClientIndustry=clientIndustries[0].name;
 function setClientIndustry(name){activeClientIndustry=name;renderClients()}
 function clientCard(c){
@@ -1907,10 +1970,6 @@ function renderClients(){
  document.getElementById('clientDetail').innerHTML=`<div class="portfolio-detail">
   <div class="portfolio-title-row"><div><div class="portfolio-title">${ic(ind.icon)}<span>${ind.name}</span></div><div class="portfolio-badges"><span class="portfolio-badge">${has} of ${ind.total} logos</span><span class="portfolio-badge">${ind.footprint} footprint</span></div></div></div>
   ${groups}
- </div>
- <div class="cl-extras">
-  <div class="cl-extra"><div class="cl-extra-title">Where to grow next</div><p><b>29% of Sigmoid's CY26 revenue</b> is in logos with no BCS yet — biggest: Compass, Goldman Sachs, Conagra, OneMain, OSI Group. Thin today: Becton Dickinson (2%) and Mars (Kellanova) (9%).</p></div>
-  <div class="cl-extra cl-extra-wins"><div class="cl-extra-title">Key wins of 2026</div><p>Leaders will share the stories behind this year's wins here. <i>Coming soon.</i></p></div>
  </div>`;
 }
 
@@ -2019,7 +2078,9 @@ document.addEventListener('keydown',e=>{
      sunday:'Long hike, longer breakfast',hometown:'Pune',watching:'Re-watching Succession',comfort:'Rajma chawal',
      talent:'Can fold a perfect paper plane',ask:'Himalayan treks',opinion:'Pineapple belongs on pizza',lang:'Hindi, English'};
    Any field left out falls back to a sample, and the "Sample answers" ribbon disappears once a person has an entry. */
-const postcardData={};
+const postcardData={
+ 'Mahantesh Revankar':{short:'Mahi',nick:'Mahi',quote:'Consultant by day, sneakerhead always.',hobbies:['Football','Singing','Guitar','Sneaker collector','Running'],sunday:'Playing football, singing, playing guitar, with a bit of work on the side.',hometown:'Belgaum, Karnataka',watching:'Freestyle jump rope (skipping)',comfort:'Biryani',talent:'Still a secret',ask:'Sneakers, fashion or travel destinations',opinion:'F1 is not a sport (hahaha). And Ronaldo is not even the 2nd greatest football player. Sorry, not sorry.',lang:'English, Hindi, Konkani, Kannada, Marathi, German (A1)'}
+};
 const PC_HOBBIES=['Trekking','Badminton','Cricket','Football','Photography','Reading','Cooking','Gaming','Gardening','Running','Travel','Chess','Music','Movies','Yoga','Coffee'];
 const PC_POOLS={
  nick:['The Planner','Chai Captain','Slack Ninja','Spreadsheet Wizard','The Connector','Quiet Storm','Deck Doctor','Snack Scout','The Optimist','Calendar Tetris Champ'],
@@ -2061,7 +2122,7 @@ function renderPostcards(){
  document.getElementById('pcCount').textContent=vis.length===data.length?`${data.length} postcards, A to Z`:`${vis.length} of ${data.length} postcards`;
  document.getElementById('pcGrid').innerHTML=vis.length?vis.map(({p,i,d})=>`<div class="pc t${d.theme}${d.sample?' sample':''}" style="--rot:${d.rot}deg" onclick="openPostcard(${i})" tabindex="0" onkeydown="if(event.key==='Enter')openPostcard(${i})">
   <div class="pc-sample">Sample</div>
-  <div class="pc-top"><div class="pc-who"><div class="pc-hello pc-hand">Hi, I'm</div><div class="pc-name pc-hand">${pcEsc(p.name.split(' ')[0])}</div><div class="pc-role">${pcEsc(p.role)}</div></div>
+  <div class="pc-top"><div class="pc-who"><div class="pc-hello pc-hand">Hi, I'm</div><div class="pc-name pc-hand">${pcEsc(d.short||p.name.split(' ')[0])}</div><div class="pc-role">${pcEsc(p.role)}</div></div>
    <div class="pc-stampwrap"><div class="pc-stamp">${pcAvatar(p)}</div><div class="pc-mark"><span>SIGMOID</span><b>BCS</b><span>2026</span></div></div></div>
   <div class="pc-quote pc-hand">&ldquo;${pcEsc(d.quote)}&rdquo;</div>
   <div class="pc-tags">${d.hobbies.map(h=>`<span class="pc-tag">${h}</span>`).join('')}</div>
@@ -2097,7 +2158,7 @@ function openPostcard(i){
    <span><b>${pcEsc(p.role)}</b>${p.reportsTo?` · reports to ${pcEsc(p.reportsTo)}`:''}</span>
    ${led.length?`<span>BCS facilitator for <b>${led.join(', ')}</b></span>`:(p.unit?`<span>Leads <b>${pcEsc(p.unit)}</b></span>`:'')}
    ${p.linkedin?`<a href="${p.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`:''}${p.email?`<a href="mailto:${p.email}">${pcEsc(p.email)}</a>`:''}</div>
-  ${d.sample?`<div class="a-note" style="background:#FFFEFA;display:inline-block;margin-top:14px">These are sample answers. ${pcEsc(p.name.split(' ')[0])}'s own will replace them once collected.</div>`:''}
+  ${d.sample?`<div class="a-note" style="background:#FFFEFA;display:inline-block;margin-top:14px">These are sample answers. ${pcEsc(d.short||p.name.split(' ')[0])}'s own will replace them once collected.</div>`:''}
   <div class="sb-nav"><button onclick="pcStep(-1)">&larr; Previous</button><button onclick="pcStep(1)">Next &rarr;</button></div></div>`;
  const m=document.getElementById('pcModal');m.classList.add('open');document.body.style.overflow='hidden';m.scrollTop=0;
 }
@@ -2108,29 +2169,28 @@ document.addEventListener('keydown',e=>{if(pcOpen<0)return;if(e.key==='Escape')c
 
 /* ---------- Onboarding (v41): a journey in four phases ---------- */
 const ONBOARD_PHASES=[
- {key:'Before Day 1',sub:'Get ready to hit the ground running',icon:'file-edit'},
  {key:'Day 1',sub:'Paperwork, laptop and your first conversations',icon:'laptop'},
  {key:'Week 1',sub:'Learn the tools, meet the people, settle in',icon:'users'},
  {key:'First 30 days',sub:'Find your footing and plan what comes next',icon:'target'}
 ];
 const ONBOARD_CATS={docs:['Documents','#B45309'],it:['IT & Access','#2d5fb0'],learn:['Learning','#1E9E94'],people:['People & Leadership','#E3262E'],perks:['Perks','#8A5BD6'],work:['Your work','#17171A']};
 const onboarding=[
- {id:'docs',when:'Before Day 1',cat:'docs',icon:'handshake',title:'Get your documents ready',sum:'ID, photo, bank details and soft copies.',html:'<p>Have these ready before your onboarding formalities:</p><ul><li>Government-issued photo ID (Aadhaar, PAN, Passport or Driving License)</li><li>Recent passport-size photograph, for your Employee ID card</li><li>Bank account details</li><li>Soft copies of all required documents</li></ul>'},
+ {id:'docs',when:'Day 1',cat:'docs',icon:'folder',title:'Get your documents ready',sum:'ID, photo, bank details and soft copies.',html:'<p>Have these ready before your onboarding formalities:</p><ul><li>Government-issued photo ID (Aadhaar, PAN, Passport or Driving License)</li><li>Recent passport-size photograph, for your Employee ID card</li><li>Bank account details</li><li>Soft copies of all required documents</li></ul>'},
  {id:'forms',when:'Day 1',cat:'docs',icon:'file-edit',title:'Submit your statutory forms',sum:'NDA, consent letter and the statutory forms.',html:'<p>Fill and submit these mandatory documents:</p><ul><li>Letter of Authorization & Consent</li><li>Non-Disclosure Agreement (NDA)</li><li>Form 11</li><li>Form 2</li><li>Form F</li></ul><div class="onboard-note">Tip: use smallpdf.com to sign and merge all the PDFs into one file before submitting.</div>'},
  {id:'it',when:'Day 1',cat:'it',icon:'laptop',title:'Set up your IT and office access',sum:'Collect your laptop, then register for office access.',html:'<p>Collect your company laptop from the IT Team on the 2nd floor, then complete face registration and biometric enrollment to get secure access to the office.</p>'},
  {id:'darwinbox',when:'Day 1',cat:'it',icon:'bar-chart',title:'Attend your Darwinbox session',sum:'Leave, attendance, timesheets and benefits in one place.',html:'<p><b>Darwinbox</b> is the company\'s HRMS: used for leave, attendance, timesheets, compensation & benefits, and future HR/IT requests. Attend the onboarding session to get familiar with it.</p><div class="onboard-note">Your login credentials arrive within 1 to 2 days of joining.</div>'},
  {id:'manager',when:'Day 1',cat:'people',icon:'user-round',title:'Meet your manager',sum:'Agree what your first weeks look like.',html:'<p>Have a first conversation with your manager on day one: who you will work with, what you will be doing in the first weeks, and who to ask for what.</p><ul><li>Ask which portfolio and engagement you will start on</li><li>Agree a plan for your first week</li><li>Ask for the BCS channels and calendar invites to join</li></ul>'},
- {id:'bgv',when:'Week 1',cat:'docs',icon:'search',title:'Complete background verification',sum:'Check your email or SMS for the OnGrid link.',html:'<p>We partner with <b>OnGrid</b> for background verification. You\'ll get an email or SMS with a verification link. Complete it as early as you can.</p>'},
- {id:'shashi',when:'Week 1',cat:'people',icon:'handshake',title:'Have an intro connect with Shashi',sum:'A short hello with the head of BCS.',html:'<p>Set up a short intro with Shashi (Vice President, BCS). It is a chance to hear the BCS story first-hand and to share what you hope to do here.</p><p>Tip: bring one question about BCS and one about your own growth.</p>',people:['Shashikiran PB'],action:{label:'See his postcard',js:"openLeaderByName('Shashikiran PB')"}},
- {id:'leadership',when:'Week 1',cat:'people',icon:'users',title:'Connect with BCS leadership',sum:'Meet the leaders you will work around.',html:'<p>Introduce yourself to the BCS leadership team. Start with the leader for your portfolio and practice, and ask your manager who else you should meet.</p><p>Not sure who is who? The org chart shows every reporting line.</p>',peopleRole:'Senior Director',action:{label:'Open the org chart',js:"go('people');setPeopleTab('org')"}},
- {id:'facilitator',when:'Week 1',cat:'people',icon:'compass',title:"Meet your portfolio's BCS facilitator",sum:"The BCS point of contact on your portfolio.",html:'<p>Every portfolio has a BCS facilitator who coordinates BCS\'s work there. Find yours, say hello, and ask how BCS fits into the accounts you will touch.</p>',action:{label:'Find your portfolio',js:"go('portfolios')"}},
- {id:'trideep',when:'Week 1',cat:'people',icon:'users',title:'Connect with Trideep Das',sum:'Billing and allocation.',html:'<p>Connect with <b>Trideep Das</b> to understand the billing and allocation processes.</p>'},
  {id:'profile',when:'Week 1',cat:'people',icon:'user-round',title:'Introduce yourself to the team',sum:'One-page profile, plus your own postcard.',html:'<p>Put together a one-page personal profile using the shared template so the team gets to know you.</p><p>Then fill in the short form behind People > Postcards: hobbies, favourite things and fun facts. Your postcard goes up for everyone, and teammates who share an interest can find you.</p>',action:{label:'See the postcards',js:"go('people');setPeopleTab('team')"}},
- {id:'coffee',when:'Week 1',cat:'people',icon:'lightbulb',title:'Have three coffee chats',sum:'Find teammates who share your interests.',html:'<p>Pick three teammates, ideally from different teams, and set up a quick coffee or call. The Postcards page shows who shares your hobbies, so conversation starts easily.</p>',action:{label:'Find like-minded teammates',js:"go('people');setPeopleTab('team')"}},
+ {id:'bgv',when:'Week 1',cat:'docs',icon:'search',title:'Complete background verification',sum:'Check your email or SMS for the OnGrid link.',html:'<p>We partner with <b>OnGrid</b> for background verification. You\'ll get an email or SMS with a verification link. Complete it as early as you can.</p>'},
+ {id:'shashi',when:'First 30 days',cat:'people',icon:'handshake',title:'Have an intro connect with Shashi',sum:'A short hello with the head of BCS.',html:'<p>Set up a short intro with Shashi (Vice President, BCS). It is a chance to hear the BCS story first-hand and to share what you hope to do here.</p><p>Tip: bring one question about BCS and one about your own growth.</p>',people:['Shashikiran PB'],action:{label:'See his postcard',js:"openLeaderByName('Shashikiran PB')"}},
+ {id:'leadership',when:'First 30 days',cat:'people',icon:'users',title:'Connect with BCS leadership',sum:'Meet the leaders you will work around.',html:'<p>Introduce yourself to the BCS leadership team. Start with the leader for your portfolio and practice, and ask your manager who else you should meet.</p><p>Not sure who is who? The org chart shows every reporting line.</p>',peopleRole:'Senior Director',action:{label:'Open the org chart',js:"go('people');setPeopleTab('org')"}},
+ {id:'trideep',when:'Week 1',cat:'people',icon:'users',title:'Connect with Trideep Das',sum:'Billing and allocation.',html:'<p>Connect with <b>Trideep Das</b> to understand the billing and allocation processes.</p>'},
  {id:'tgif',when:'Week 1',cat:'people',icon:'lightbulb',title:'Catch your first TGIF',sum:'The weekly project showcase.',html:'<p>TGIF (Thank God It\'s Friday) is our Friday showcase. At each session a team member presents a project they have been part of, so everyone learns what the rest of BCS is working on.</p><p>Join as a listener in your first weeks and ask questions. If you have not received the invite, ask your manager.</p>',action:{label:'Browse the TGIF archive',js:"goLife('tgifArchive')"}},
+ {id:'peers',when:'Week 1',cat:'people',icon:'users',title:'Meet your peers',sum:'Connect with people who joined around the same time.',html:'<p>Reach out to colleagues who joined around the same time as you, and to people at your own level in BCS. They are the best people to compare notes with in your first weeks.</p><ul><li>Send a few short messages and set up a quick catch-up</li><li>Ask what they wish they had known in week one</li></ul>'},
+ {id:'peerlunch',when:'Week 1',cat:'people',icon:'utensils',title:'Have lunch with the team',sum:'Join a team lunch or invite a peer.',html:'<p>Join your team for lunch, or invite a peer from another project. It is the easiest way to meet people outside your day-to-day work.</p>'},
  {id:'learn',when:'Week 1',cat:'learn',icon:'graduation-cap',title:'Explore the learning platforms',sum:'Takshashila, Disprz and this hub.',html:'<p><b>Takshashila</b> is our online learning platform, and <b>Disprz</b> is where workforce learning & enablement content lives. Credentials arrive within 1 to 3 days.</p><p>For consulting-specific knowledge (domain capabilities, accelerators, use cases and case studies), see Resources on this site.</p>',action:{label:'Open Resources',js:"goRes('built')"}},
  {id:'training',when:'Week 1',cat:'learn',icon:'target',title:'Finish your mandatory training',sum:'POSH, information security and company policies.',html:'<p>Complete these training modules within your assigned timeline:</p><ul><li>POSH (Prevention of Sexual Harassment)</li><li>Information Security</li><li>Company Resources & Policies</li></ul>'},
- {id:'knowbcs',when:'Before Day 1',cat:'learn',icon:'compass',title:'Get to know BCS',sum:'A quick read on what we do and who we work with.',html:'<p>Go through Know BCS, Clients and Portfolios to see what BCS does, who we work with and how Sigmoid is organised. Then read the short list of Essential Reading in Capabilities.</p>',action:{label:'Open Know BCS',js:"go('bcs')"}},
+ {id:'knowbcs',when:'Week 1',cat:'learn',icon:'compass',title:'Get to know BCS',sum:'A quick read on what we do and who we work with.',html:'<p>Go through Know BCS, Clients and Portfolios to see what BCS does, who we work with and how Sigmoid is organised. Then read the short list of Essential Reading in Capabilities.</p>',action:{label:'Open Know BCS',js:"go('bcs')"}},
  {id:'hungerbox',when:'Week 1',cat:'perks',icon:'utensils',title:'Activate HungerBox',sum:'Cafeteria services and food coupons.',html:'<p>Your <b>HungerBox</b> credentials give you access to cafeteria services and food coupon benefits.</p>'},
  {id:'benefits',when:'Week 1',cat:'perks',icon:'gift',title:'Check out your employee benefits',sum:'NoBroker, Cult.fit and more.',html:'<p>We partner with <b>NoBroker</b> and <b>Cult.fit</b> for additional benefits. Reach out to HR for enrollment details and eligibility.</p>'},
  {id:'rnr',when:'First 30 days',cat:'learn',icon:'gift',title:'Learn how rewards work',sum:'SPOT, Above and Beyond and more.',html:'<p>BCS recognises people through practice-level awards (SPOT, Above and Beyond, Project Leadership, Brilliant Beginner) and portfolio-level awards. Read what each one is given for, so you know what great work looks like here.</p>',action:{label:'See the awards',js:"goLife('lifeRewards')"}},
@@ -2155,7 +2215,7 @@ function renderOnboarding(){
  const phaseStats=ONBOARD_PHASES.map(p=>{const it=onboarding.filter(o=>o.when===p.key);return {...p,total:it.length,done:it.filter(o=>onboardDone[o.id]).length}});
  document.getElementById('onboardProgress').innerHTML=`<div class="ob-hero">
   <div class="ob-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ob-ring-bg"/><circle cx="60" cy="60" r="52" class="ob-ring-fg" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/></svg><div><b>${pct}%</b><span>${done} of ${total}</span></div></div>
-  <div class="ob-hero-text"><h3>${done===total?'You are all set. Welcome to BCS!':'Your first 30 days at BCS'}</h3><p>${next?`Next up: <b>${next.title}</b>`:'Every step is done. Thank you for taking the time.'}</p>
+  <div class="ob-hero-text"><div><h3>${done===total?'You are all set. Welcome to BCS!':'Your first 30 days at BCS'}</h3><p>${next?`Next up: <b>${next.title}</b>`:'Every step is done. Thank you for taking the time.'}</p></div>
    <div class="ob-phase-nav">${phaseStats.map((p,i)=>`<button onclick="document.getElementById('obPhase${i}').scrollIntoView({behavior:'smooth',block:'start'})" class="${p.done===p.total?'full':''}"><span>${p.key}</span><em>${p.done}/${p.total}</em></button>`).join('')}</div></div></div>`;
  document.getElementById('onboardList').innerHTML=phaseStats.map((p,i)=>{
   const items=onboarding.filter(o=>o.when===p.key);
@@ -2227,7 +2287,7 @@ Anitta Giji|Management Consultant
 Bhavik Dilip Bafna|Intern
 Kakumani Srikanth|Associate Director
 Kshitij Dharwal|Senior Business Analyst
-Mahi Revankar|Associate Manager, Business Insights Consulting
+Mahantesh Revankar|Associate Manager, Business Insights Consulting
 Preksha Gupta|Associate Manager, Business Insights Consulting
 Rucha Arun Borhade|UI/UX Designer
 Saurabh Shrirang Shiwankar|UI/UX Designer
@@ -2381,7 +2441,7 @@ const careerCampus=[
 ];
 /* keep the global search entries in step with the new ladder */
 careerRoleDetails.length=0;careerNodes.forEach(n=>careerRoleDetails.push({role:n.label,phase:n.phase==='IC'?'IC':(n.phase==='PD'?'People & delivery':'Leadership'),note:n.full+'. '+n.note}));
-let careerSel='EM',careerShowCampus=true;
+let careerSel='EM',careerShowCampus=false;
 const CM={W:1100,H:450,x0:68,dx:107,yMC:178,yBIA:318,yS:248};
 const cmX=n=>CM.x0+n.col*CM.dx;
 const cmY=n=>n.lane==='mc'?CM.yMC:n.lane==='bia'?CM.yBIA:CM.yS;
@@ -2417,7 +2477,7 @@ function renderCareerMap(){
    <text x="${x}" y="${y+5}" text-anchor="middle" class="cm-num" fill="${c}">${n.n}</text>
    <text x="${x}" y="${y-(n.merge?38:34)}" text-anchor="middle" class="cm-lbl">${n.label}</text></g>`});
  svg+=`</svg>`;
- document.getElementById('careerMap').innerHTML=`<div class="cm-top"><div class="cm-legend"><span><i class="dot"></i>Number in each circle = people at that level today</span><span><i class="dot camp"></i>Campus hires joining in 2027</span></div><button class="cm-toggle${careerShowCampus?' on':''}" onclick="careerToggleCampus()" aria-pressed="${careerShowCampus}">${careerShowCampus?'Hide':'Show'} 2027 campus hires</button></div><div class="cm-scroll">${svg}</div><div class="cm-hint">Tap any step to see what it means. Entry-level roles today: 5 of 59.</div>`;
+ document.getElementById('careerMap').innerHTML=`<div class="cm-top"><div class="cm-legend"><span><i class="dot"></i>Number in each circle = people at that level today</span>${careerShowCampus?'<span><i class="dot camp"></i>Campus hires joining in 2027</span>':''}</div><button class="cm-toggle${careerShowCampus?' on':''}" onclick="careerToggleCampus()" aria-pressed="${careerShowCampus}">${careerShowCampus?'Hide':'Show'} campus hires</button></div><div class="cm-scroll">${svg}</div><div class="cm-hint">Tap any step to see what it means. Entry-level roles today: 5 of 59.</div>`;
  careerDetail();
 }
 function careerToggleCampus(){careerShowCampus=!careerShowCampus;if(!careerShowCampus&&careerCampus.some(c=>c.id===careerSel&&!c.nodeless))careerSel='EM';renderCareerMap()}
@@ -2440,6 +2500,7 @@ function careerDetail(){
 }
 const byIdN=id=>careerNodes.find(n=>n.id===id);
 function renderCareerCampus(){
+ if(!document.getElementById('careerCampus'))return;
  document.getElementById('careerCampus').innerHTML=careerCampus.map(c=>`<div class="cc-card ${c.lane}" onclick="careerPick('${c.nodeless?c.to:c.id}');document.getElementById('careerMap').scrollIntoView({behavior:'smooth',block:'center'})"><div class="cc-top"><span class="cc-sn">${c.sn}</span><span class="cc-n">${c.joiners}</span></div><h4>${c.full}</h4><div class="cc-kind">${c.kind}</div><p>${c.blurb}</p><div class="cc-to">Lands at <b>${c.to}</b> on the ${c.lane==='mc'?'Consulting':'BIA'} track</div></div>`).join('');
 }
 
@@ -2497,7 +2558,7 @@ const bcsStory=[
  {y:'2013',t:'Sigmoid is founded',d:'An AI-first data solutions company is born.'},
  {y:'Before 2025',t:'Growing alongside Data Science',d:'The consulting work that became BCS grew within the Data Science practice.'},
  {y:'2025',t:'BCS is formalised',d:'Business Consulting & Solutions is established as a practice in its own right.',now:true},
- {y:'Today',t:'A growing practice',d:'70 + 5 people, 29 of Sigmoid\'s 52 logos and $1.74M of FY27 revenue so far.'}
+ {y:'Today',t:'A growing practice',d:'70 + 5 people, working across all five portfolios and three industries.'}
 ];
 function renderBcsStory(){
  const a=document.getElementById('bcsStory');if(a)a.innerHTML=`<div class="sh"><div class="eyebrow">Our story</div><h2>How BCS came to be</h2><p>A young practice, formalised in 2025.</p></div><div class="x-tl">${bcsStory.map(s=>`<div class="x-tl-i${s.now?' now':''}"><span class="x-dot"></span><em>${s.y}</em><h4>${s.t}</h4><p>${s.d}</p></div>`).join('')}</div>`;
@@ -2510,7 +2571,7 @@ function tgifCard(compact){return `<div class="x-tgif${compact?' compact':''}"><
 const bcsEvents=[
  {n:'All-Hands',when:'Once a year · December',status:'live',icon:'users',d:'The whole practice in one room. We look back at the year, share the numbers, celebrate wins and set the direction for the next one.',tags:['Whole practice','Annual']},
  {n:'TGIF',sub:'Thank God It\'s Friday',when:'On Fridays',status:'live',icon:'lightbulb',d:'One teammate showcases a project they have been part of, so everyone learns what the rest of BCS is working on across portfolios and clients.',tags:['Project showcase','Weekly'],tgif:true},
- {n:'Lunch & Learn',sub:'Community of practice',when:'Monthly · suggested',status:'proposed',icon:'graduation-cap',d:'A practitioner teaches a framework, tool or domain topic in 45 minutes. Where TGIF shows what we did, this builds what we know.',why:'Firms use it to turn individual expertise into shared practice skills.',tags:['Skill building','Monthly']},
+ {n:'To be added',sub:'Another rhythm',when:'To be decided',status:'proposed',icon:'sparkles',d:'A slot for another way the practice comes together. To be decided.',tags:['Placeholder']},
  {n:'Quarterly Town Hall',sub:'Practice pulse',when:'Every quarter · suggested',status:'proposed',icon:'compass',d:'Leadership shares practice numbers, hiring, wins and roadmap, then opens the floor for questions. A mini all-hands between the annual ones.',why:'Keeps a growing practice aligned between annual meets, with a direct line to leadership.',tags:['Leadership connect','Quarterly']}
 ];
 function renderBcsEvents(){
@@ -2521,24 +2582,24 @@ function renderBcsEvents(){
   <h4>${e.n}${e.sub?`<small>${e.sub}</small>`:''}</h4><div class="x-ev-when">${e.when}</div><p>${e.d}</p>
   ${e.why?`<p class="x-ev-why"><b>Why:</b> ${e.why}</p>`:''}
   <div class="x-ev-tags">${e.tags.map(t=>`<i>${t}</i>`).join('')}</div>
-  ${e.tgif?`<ul class="x-ev-ul"><li>New here? Just come along and listen.</li><li>Ask your manager for the invite if you have not received it.</li></ul><a class="link-arrow" onclick="goLife('tgifArchive')">See the archive &rarr;</a>`:''}</div>`).join('')}</div>`;
+  ${e.tgif?`<ul class="x-ev-ul"><li>New here? Just come along and listen.</li><li>Ask your manager for the invite if you have not received it.</li></ul>`:''}</div>`).join('')}</div>`;
 }
 
 /* ---- Rewards ---- */
 const bcsAwards=[
- {n:'SPOT',cadence:'Monthly',color:'#E3262E',d:'On-the-spot recognition for a specific contribution that made a difference: a quick turnaround, a client save, a helping hand when it counted.',basis:'A timely, specific contribution'},
- {n:'Above and Beyond',cadence:'',color:'#B45309',d:'For going well past the role: taking ownership of a gap, putting in the extra effort, or lifting the team or a client outcome beyond what was expected.',basis:'Ownership and effort beyond the role'},
- {n:'Project Leadership',cadence:'',color:'#2d5fb0',d:'For leading a project or workstream end to end: shaping the plan, driving the team, managing the client and landing the result.',basis:'Leading delivery and the team'},
- {n:'Brilliant Beginner',cadence:'',color:'#1E9E94',d:'For a newer joiner who made a strong impact early: learning fast, taking initiative and contributing like a veteran.',basis:'Early impact from a new joiner'}
+ {n:'SPOT',cadence:'Monthly',color:'#E3262E',d:'Recognising individuals who strengthen practice capabilities and drive meaningful impact through initiatives such as mentoring, training, interviewing, knowledge sharing and niche skill development. The award also recognises immediate wins and contributions that go beyond routine expectations and create tangible value for the practice.',basis:'Strengthening the practice, and immediate wins beyond routine'},
+ {n:'Above and Beyond',cadence:'Quarterly',color:'#B45309',d:'Recognises consistent delivery that crosses from \u2018good\u2019 to \u2018beyond what was asked\u2019, with specific, attributable instances of exceeding role expectations in the quarter.',basis:'Specific instances of exceeding role expectations'},
+ {n:'Project Leadership',cadence:'',color:'#2d5fb0',d:'For leading a project or workstream end to end: shaping the plan, driving the team, managing the client and landing the result.',basis:'Leading delivery and the team',draft:true},
+ {n:'Brilliant Beginner',cadence:'First 12 months',color:'#1E9E94',d:'Recognises employees in their first year who have demonstrated early excellence: learning fast, contributing meaningfully and showing cultural fit within their first 12 months at Sigmoid.',basis:'Early excellence in the first year'}
 ];
 function renderBcsRewards(){
  const el=document.getElementById('lifeRewards');if(!el)return;
- const card=a=>`<div class="x-aw" style="--ac:${a.color}"><div class="x-medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.2 7 22l5-3 5 3-1.5-7.8"/></svg></div><div><h4>${a.n}${a.cadence?`<em>${a.cadence}</em>`:''}</h4><p>${a.d}</p><span class="x-aw-b">Given for: ${a.basis}</span></div></div>`;
+ const card=a=>`<div class="x-aw" style="--ac:${a.color}"><div class="x-medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.2 7 22l5-3 5 3-1.5-7.8"/></svg></div><div><h4>${a.n}${a.cadence?`<em>${a.cadence}</em>`:''}</h4><p>${a.d}</p><span class="x-aw-b">Given for: ${a.basis}</span>${a.draft?'<span class="x-aw-dr">Definition to be confirmed</span>':''}</div></div>`;
  el.innerHTML=`<div class="sh"><div class="eyebrow">Rewards and recognition</div><h2>What gets recognised, and why</h2><p>Awards exist at two levels. One celebrates the whole practice; the other celebrates your portfolio.</p></div>
  <div class="x-lvl"><div class="x-lvl-h"><span>1</span><div><h3>Practice-level awards</h3><p>Recognise contributions across the whole practice.</p></div></div><div class="x-aws">${bcsAwards.map(card).join('')}</div></div>
  <div class="x-lvl two"><div class="x-lvl-h"><span>2</span><div><h3>Portfolio-level awards</h3><p>The same kinds of awards, run portfolio by portfolio. BCS people working in a portfolio compete for that portfolio's awards.</p></div></div>
-  <div class="x-pfaw">${portfolios.map(p=>`<div class="x-pfaw-c"><b>${p.id}</b><span>${PF_TAGS[p.id]||''}</span><div>${bcsAwards.map(a=>`<i style="--ac:${a.color}">${a.n}</i>`).join('')}</div></div>`).join('')}</div></div>
- <p class="x-note">Nomination steps, cadence of each award and past winners will be added here as they are confirmed.</p>`;
+  <div class="x-pfaw">${portfolios.map(p=>`<div class="x-pfaw-c"><b>${p.id}</b><div>${bcsAwards.filter(a=>a.n!=='Brilliant Beginner').map(a=>`<i style="--ac:${a.color}">${a.n}</i>`).join('')}</div></div>`).join('')}</div></div>
+ <p class="x-note">Award definitions follow the official Sigmoid wording. Nomination steps and past winners will be added here as they are confirmed.</p>`;
 }
 
 /* ---- Gallery ---- */
@@ -2645,7 +2706,7 @@ const whoAsk=[
  {c:'Growth and people',q:'Career path, promotion or feedback',a:['Your manager'],act:{l:'Open Career paths',js:"go('career')"},note:'Start with your manager, then HR.',icon:'target'},
  {c:'Growth and people',q:'Finding a teammate with a skill or interest',act:{l:'Browse postcards',js:"go('people');setPeopleTab('team')"},note:'Postcards show hobbies and interests. The org chart shows reporting lines.',icon:'user-round'},
  {c:'Growth and people',q:'Presenting at a TGIF',a:['Vidit Singla'],aNote:'TGIF coordinator',act:{l:'See the archive',js:"go('life')"},note:'Reach out to pick a slot and share your topic.',icon:'lightbulb'},
- {c:'This hub',q:'Updating content, adding photos or reporting a mistake',a:['Mahi'],aNote:'Hub owner',note:'Send updates, new photos or corrections.',icon:'settings'}
+ {c:'This hub',q:'Updating content, adding photos or reporting a mistake',a:['Mahantesh Revankar'],aNote:'Hub owner',note:'Send updates, new photos or corrections.',icon:'settings'}
 ];
 let askCat='All',askQ='';
 function askPeople(r){
@@ -2718,17 +2779,6 @@ const glossary=[
  ['ALT','Account Leadership Team','The smaller, delivery-focused team around an account.','Organisation'],
  ['PDO','Project Delivery Owner','Leads an engagement. Just as an account has an ALT, a project has a PDO. From EM onward, becoming a PDO is the aim of the path.','Organisation'],
  ['SPOC','Single point of contact','BCS\'s Portfolio Consulting Leader for a portfolio, the person to contact about BCS work there.','Organisation'],
- ['MC track','Consulting track','The ladder of MCA, MC and SMC. It merges with the BIA track at EM.','Careers'],
- ['BIA track','','The analyst-side ladder of BA, SBA and AM. It merges with the consulting track at EM.','Careers'],
- ['Campus hire','','A graduate joining through a campus drive, as an intern first and then converting to a full-time role.','Careers'],
- ['SIP','Summer Internship Program','The summer internship for MBA students. SIP interns can convert to MCA.','Careers'],
- ['FTE','Full-time employee','A permanent role, as opposed to an internship.','Careers'],
- ['All-Hands','','The annual meeting of the whole practice, held in December.','Rhythms and rewards'],
- ['TGIF','Thank God It\'s Friday','The Friday project showcase where a teammate presents work they have been part of.','Rhythms and rewards'],
- ['SPOT','','The monthly on-the-spot recognition award.','Rhythms and rewards'],
- ['Above and Beyond','','Practice-level award for going well past the role.','Rhythms and rewards'],
- ['Project Leadership','','Practice-level award for leading a project end to end.','Rhythms and rewards'],
- ['Brilliant Beginner','','Practice-level award for strong early impact from a new joiner.','Rhythms and rewards'],
  ['Logo','','A client company. "29 of 52 logos" means BCS works in 29 of the 52 Sigmoid clients with revenue in the year.','Business'],
  ['Footprint','','The value of the engagements BCS is part of, divided by Sigmoid\'s total revenue.','Business'],
  ['CY26','Calendar year 2026','January to December 2026.','Business'],
@@ -2752,12 +2802,40 @@ const glossary=[
  ['HungerBox','','Cafeteria services and food coupons.','Tools and policies'],
  ['OnGrid','','The partner that runs background verification.','Tools and policies'],
  ['POSH','Prevention of Sexual Harassment','Mandatory training for every employee.','Tools and policies'],
- ['NDA','Non-Disclosure Agreement','The confidentiality agreement signed on joining.','Tools and policies']
+ ['NDA','Non-Disclosure Agreement','The confidentiality agreement signed on joining.','Tools and policies'],
+ ['PoV','Point of view','A short, argued view on a topic or a client problem.','Industry'],
+ ['POC','Proof of concept','A small build that shows an idea can work before a full engagement.','Industry'],
+ ['MVP','Minimum viable product','The smallest version of a solution that delivers value and can be tested.','Industry'],
+ ['MECE','Mutually exclusive, collectively exhaustive','A way to structure a problem so the parts do not overlap and nothing is missed.','Industry'],
+ ['KPI','Key performance indicator','A measure used to track progress against a goal.','Industry'],
+ ['OKR','Objectives and key results','A goal-setting method that links an objective to measurable results.','Industry'],
+ ['ROI','Return on investment','The value gained compared with the cost.','Industry'],
+ ['TCO','Total cost of ownership','The full cost of a solution over its life, not only the purchase price.','Industry'],
+ ['TAM / SAM / SOM','Total, serviceable and obtainable market','Three ways of sizing a market opportunity, from widest to most realistic.','Industry'],
+ ['GTM','Go-to-market','The plan for how a product or offering reaches customers.','Industry'],
+ ['BAU','Business as usual','Regular, ongoing operations as opposed to a one-off project.','Industry'],
+ ['SME','Subject matter expert','Someone with deep knowledge of a domain or tool.','Industry'],
+ ['RACI','Responsible, accountable, consulted, informed','A grid that shows who does what on a task or project.','Industry'],
+ ['PMO','Project management office','The team that sets and tracks project standards and status.','Industry'],
+ ['SLA','Service level agreement','A commitment on the quality or speed of a service.','Industry'],
+ ['QBR','Quarterly business review','A regular review of progress and plans with a client.','Industry'],
+ ['SteerCo','Steering committee','The senior group that guides and signs off a project.','Industry'],
+ ['RFI / RFQ','Request for information / quotation','Early-stage requests from a client, ahead of a full RFP.','Industry'],
+ ['MSA','Master services agreement','The umbrella contract under which individual SOWs are signed.','Industry'],
+ ['T&M / FFP','Time and materials / fixed-fee project','Two common ways of pricing an engagement.','Industry'],
+ ['FMCG','Fast-moving consumer goods','Another name for CPG: everyday products that sell quickly.','Industry'],
+ ['SKU','Stock-keeping unit','A single product variant, such as one pack size of one flavour.','Industry'],
+ ['TPM / TPO','Trade promotion management / optimisation','Planning and improving the discounts and promotions run with retailers.','Industry'],
+ ['S&OP','Sales and operations planning','The process that aligns demand forecasts with supply plans.','Industry'],
+ ['HCP / HCO','Healthcare professional / organisation','The doctors and the institutions that Life Sciences clients engage.','Industry'],
+ ['KYC / AML','Know your customer / anti-money laundering','Compliance checks that banks must run on customers and transactions.','Industry'],
+ ['NPS','Net promoter score','A measure of how likely customers are to recommend a company.','Industry'],
+ ['YoY / QoQ','Year on year / quarter on quarter','Ways of comparing a figure with the same period in the past.','Industry'],
+ ['EBITDA','Earnings before interest, taxes, depreciation and amortisation','A common measure of a company\'s operating profit.','Industry'],
 ];
 let glosQ='',glosCat='All';
 function glossaryAll(){
- const dg=(typeof careerNodes!=='undefined'?careerNodes:[]).filter(n=>n.lane&&!n.ghost&&!n.nodeless).map(n=>[n.label,n.full,n.note?String(n.note).split('.')[0]+'.':'A designation on the BCS career ladder.','Designations']);
- return [...glossary,...dg].sort((a,b)=>a[0].localeCompare(b[0]));
+ return [...glossary].sort((a,b)=>a[0].localeCompare(b[0]));
 }
 function renderGlossary(){
  const el=document.getElementById('resView-gloss');if(!el)return;
@@ -2792,30 +2870,25 @@ const beyondGroups=[
  {t:'Win business',icon:'handshake',color:'#E3262E',items:[
   {n:'Pre-sales support',d:'Frame the problem, scope and size solutions, and help close deals.',ok:true},
   {n:'RFP responses',d:'Shape and write responses to client requests for proposals.',ok:true},
-  {n:'Case studies',d:'Turn finished engagements into stories others can reuse.',ok:true},
-  {n:'Account planning',d:'Map a client\'s needs and where BCS can grow in the account.'},
-  {n:'Pilots and proofs of concept',d:'Build a small proof to win a bigger engagement.'}]},
+  {n:'Case studies',d:'Turn finished engagements into stories others can reuse.',ok:true}]},
  {t:'Build the practice',icon:'lightbulb',color:'#2d5fb0',items:[
-  {n:'Offerings and accelerators',d:'Design and build reusable offerings and accelerators.'},
   {n:'Playbooks and templates',d:'Write the documents the whole team reuses.'},
-  {n:'Thought leadership',d:'Write point-of-view articles, whitepapers or webinar talks.'},
   {n:'Industry and competitor intelligence',d:'Track trends, competitors and client spend.'},
-  {n:'Practice dashboards',d:'Own reporting such as revenue and footprint trackers.'}]},
+  {n:'Offerings and accelerators',d:'Design and build reusable offerings and accelerators.'}]},
  {t:'Grow people',icon:'users',color:'#1E9E94',items:[
   {n:'Interviews',d:'Interview candidates. Open to select designations onwards.',ok:true},
   {n:'Campus hiring and intern mentoring',d:'Join campus drives and guide interns through their journey.'},
   {n:'Mentoring and buddying',d:'Be a buddy to a new joiner or mentor a teammate.'},
-  {n:'Teaching',d:'Present at TGIF or run a Lunch & Learn session.'}]},
- {t:'Shape the organisation',icon:'compass',color:'#8A5BD6',items:[
-  {n:'Internal org development',d:'Take part in initiatives that improve how the practice and Sigmoid run.',ok:true},
-  {n:'Culture and events',d:'Help plan the All-Hands, team outings and welcome events.'},
-  {n:'Rewards and recognition',d:'Support the awards, from nominations to celebration.'},
-  {n:'Process improvement',d:'Fix a recurring pain point in how we work.'}]}
+  {n:'Knowledge sharing',d:'Present at TGIF or share what you know with the team.'}]},
+ {t:'Contribute to organisational growth',icon:'compass',color:'#8A5BD6',items:[
+  {n:'Process improvement',d:'Fix a recurring pain point in how we work.'},
+  {n:'To be added',d:'A place for another way to contribute.',ph:true},
+  {n:'To be added',d:'A place for another way to contribute.',ph:true}]}
 ];
 function renderBeyond(){
  const el=document.getElementById('bcsBeyond');if(!el)return;
  el.innerHTML=`<div class="sh"><div class="eyebrow">Beyond client projects</div><h2>More ways to contribute</h2><p>Your work at BCS is not only client delivery. These are other things you can take on, alongside your project. Dashed cards are ideas; talk to your manager about any that interest you.</p></div>
- <div class="x-bey">${beyondGroups.map(g=>`<div class="x-bey-g" style="--bc:${g.color}"><div class="x-bey-h"><span>${ic(g.icon)}</span><h3>${g.t}</h3></div>${g.items.map(i=>`<div class="x-bey-i${i.ok?'':' idea'}"><b>${i.n}</b>${i.ok?'':'<em>Idea</em>'}<p>${i.d}</p></div>`).join('')}</div>`).join('')}</div>
+ <div class="x-bey">${beyondGroups.map(g=>`<div class="x-bey-g" style="--bc:${g.color}"><div class="x-bey-h"><span>${ic(g.icon)}</span><h3>${g.t}</h3></div>${g.items.map(i=>`<div class="x-bey-i${i.ok?'':' idea'}"><b>${i.n}</b>${i.ok?'':`<em>${i.ph?'Placeholder':'Idea'}</em>`}<p>${i.d}</p></div>`).join('')}</div>`).join('')}</div>
  <div class="x-bey-cta"><div><b>Want to get involved?</b><span>Tell your manager, or find the right person in Who do I ask.</span></div><a class="btn btn-red" onclick="go('resources');setTimeout(()=>resTabSet('ask'),10)">Who do I ask? &rarr;</a></div>`;
 }
 
@@ -2881,12 +2954,12 @@ function wowCount(el){
 }
 
 /* reveal on scroll */
-const RV_SEL='.sec>*,.x-bey>*,.x-prac>*,.x-pfs>*,.x-ev>*,.x-aws>*,.x-ask-grid>*,.x-play-grid>*,.paths>*,.latest-grid>*,.x-blocks>.x-block,.x-teaser>*,.x-tl>*,.a-three>*,.bento>*,.x-tg-stats>*,.x-pfaw>*,.stats-grid>*,.grid-3>*,.ob-grid>*,.ob-phase,.x-lead2>*';
+const RV_SEL='.sec>*,.x-glance>*,.x-bey>*,.x-prac>*,.x-pfs>*,.x-ev>*,.x-aws>*,.x-ask-grid>*,.x-play-grid>*,.paths>*,.latest-grid>*,.x-blocks>.x-block,.x-teaser>*,.x-tl>*,.a-three>*,.bento>*,.x-tg-stats>*,.x-pfaw>*,.stats-grid>*,.grid-3>*,.ob-grid>*,.ob-phase,.x-lead2>*';
 const GLOW_SEL='.x-block,.x-pr,.x-pf,.x-ask,.x-pb,.x-evc,.x-aw,.x-bey-g,.x-pfaw-c,.x-teaser>a,.path-col,.latest-card,.bt,.ob-card,.x-tg-upc,.x-cell,.a-card,.x-lead,.pc-card,.cc-why>div';
 let rvIO=null;
 function wowTag(root){
  root=root||document;
- if(!rvIO)rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvIO.unobserve(e.target);if(e.target.classList.contains('hstat')||e.target.closest&&e.target.closest('.x-tg-stats'))wowCount(e.target.querySelector('b')||e.target)}}),{threshold:0.06,rootMargin:'0px 0px -6% 0px'});
+ if(!rvIO)rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvIO.unobserve(e.target);if(e.target.classList.contains('hstat')||e.target.classList.contains('x-gl-t')||e.target.closest&&e.target.closest('.x-tg-stats'))wowCount(e.target.querySelector('b')||e.target)}}),{threshold:0.06,rootMargin:'0px 0px -6% 0px'});
  root.querySelectorAll(RV_SEL).forEach(el=>{
   if(el.classList.contains('rv')||el.closest('.section-head')||el.matches('.section-head,script,style,.hhero'))return;
   const sib=el.parentElement?[...el.parentElement.children].indexOf(el):0;el.style.setProperty('--d',Math.min(sib,8));
@@ -2912,7 +2985,7 @@ function renderMarquee(){
 const _wowGo=go;
 go=function(k){_wowGo(k);wowHeroes();wowTag(document.querySelector('.page.active')||document);if(k==='home')wowHero()};
 
-renderBCS();renderCats();renderKB();renderPostcards();renderPortfolioTabs();renderPortfolioDetail();renderClients();renderPltStructureTable();renderHomeNav();renderHomeLatest();renderBcsStats();renderBcsAbout();renderBcsGrowth();renderBuilt();renderWhere();renderPeopleTabs();renderOrgChart();renderMarquee();document.getElementById("btIc1").innerHTML=ic("handshake");document.getElementById("btIc2").innerHTML=ic("rocket");document.getElementById("btIc3").innerHTML=ic("compass");renderOnboarding();renderBcsStory();renderOrgExplainer();renderGallery();renderHomeMoments();renderBeyond();renderTgifArchive();renderResources();renderLifeGallery();renderCareerMap();renderCareerCampus();renderCareerTracks();
+renderBCS();renderCats();renderKB();renderPostcards();renderPortfolioTabs();renderPortfolioDetail();renderClients();renderPltStructureTable();renderHomeNav();renderHomeLatest();renderBcsStats();renderBcsGlance();renderBcsAbout();renderBcsGrowth();renderBuilt();renderWhere();renderPeopleTabs();renderOrgChart();renderMarquee();document.getElementById("btIc1").innerHTML=ic("handshake");document.getElementById("btIc2").innerHTML=ic("rocket");document.getElementById("btIc3").innerHTML=ic("compass");renderOnboarding();renderBcsStory();renderOrgExplainer();renderGallery();renderHomeMoments();renderBeyond();renderTgifArchive();renderResources();renderLifeGallery();renderCareerMap();renderCareerCampus();renderCareerTracks();
 function go(key){if(key==='capabilities'){key='resources';resTabSet('play')}document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.dataset.page===key));document.querySelectorAll('#mainNav a').forEach(a=>a.classList.toggle('active',a.dataset.page===(key==='career'?'people':key)));window.scrollTo({top:0,left:0,behavior:"instant"});if(location.hash!=='#/'+key)location.hash='/'+key;if(key==='bcs')animateBcsStats();}
 window.addEventListener('hashchange',()=>{const key=(location.hash.replace('#/','')||'home');go(key);});
 go((location.hash.replace('#/','')||'home'));
